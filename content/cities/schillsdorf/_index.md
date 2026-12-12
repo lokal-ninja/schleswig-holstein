@@ -1,6 +1,6 @@
 ---
 title: Schillsdorf
 url: /schillsdorf/
-latitude: 54.103
-longitude: 10.107
+latitude: 54.099
+longitude: 10.108
 ---

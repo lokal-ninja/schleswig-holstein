@@ -1,6 +1,6 @@
 ---
 title: Wattenbek
 url: /wattenbek/
-latitude: 54.174
-longitude: 10.057
+latitude: 54.162
+longitude: 10.055
 ---

@@ -1,6 +1,6 @@
 ---
 title: Todendorf
 url: /todendorf/
-latitude: 53.692
-longitude: 10.323
+latitude: 53.713
+longitude: 10.342
 ---
