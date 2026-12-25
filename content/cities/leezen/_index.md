@@ -1,6 +1,6 @@
 ---
 title: Leezen
 url: /leezen/
-latitude: 53.869
-longitude: 10.253
+latitude: 53.873
+longitude: 10.26
 ---
